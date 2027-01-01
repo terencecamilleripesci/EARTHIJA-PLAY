@@ -1,0 +1,10 @@
+{
+ "name": "EARTHIJA", "short_name": "EARTHIJA", "description": "A creature adventure on the real shape of Malta.",
+ "id": "./", "start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any",
+ "background_color": "#dff4ff", "theme_color": "#0a0d24", "categories": ["games"],
+ "icons": [
+  { "src": "art/icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "art/icon-512.png", "sizes": "512x512", "type": "image/png" },
+  { "src": "art/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}

@@ -1,0 +1,1 @@
+import{c as r}from"./chunk-RWBIQEFR.js";var i=!1;function h(){i||(i=!0,r.prototype.createDepthStencilTexture=function(e,t,n){if(t.isCube){let u=e.width||e;return this._createDepthStencilCubeTexture(u,t)}else return this._createDepthStencilTexture(e,t,n)})}export{h as a};
